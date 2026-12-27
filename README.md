@@ -1,12 +1,26 @@
 <p align="center">
-  <a href="docs/gallery.md"><img width="100%" src="docs/frames/title.webp" alt="锦城雨歇 · 明代成都蜀王府｜After the Rain"></a>
+  <strong>简体中文</strong>　 / 　<a href="README.en.md">English</a>
 </p>
 
 <p align="center">
-  <a href="docs/gallery.md"><b>图录</b></a>　·　<a href="docs/history.md">考据</a>　·　<a href="docs/production.md">手记</a>　·　<a href="docs/engineering.md">工程</a>
+  <a href="docs/gallery.md"><img width="100%" src="docs/frames/title.webp" alt="锦城雨歇 · 明代成都蜀王府 | After the Rain"></a>
 </p>
 
-**《锦城雨歇》** 用三分钟重现明代成都蜀王府。 万历年间，一场晨雨落在金水河两岸。镜头跟着挑夫穿过早市，越过石桥，沿王府中轴走到承运殿，最后停在东苑的水榭。
+<p align="center">
+  <strong>明代成都蜀王府 · 三维复原短片</strong><br>
+  <em>The Shu Princely Palace in Ming Chengdu</em>
+</p>
+
+<p align="center">
+  <a href="docs/shots.md"><img src="docs/badges/film.svg" alt="03:00 · 1080p · 24 FPS"></a>
+  <a href="docs/engineering.md"><img src="docs/badges/tools.svg" alt="Blender · C++ · Three.js"></a>
+</p>
+
+<p align="center">
+  <a href="docs/gallery.md">镜头图录</a> &nbsp;·&nbsp; <a href="docs/history.md">复原依据</a> &nbsp;·&nbsp; <a href="docs/production.md">制作手记</a> &nbsp;·&nbsp; <a href="docs/engineering.md">工程指南</a>
+</p>
+
+万历年间，一场晨雨落在金水河两岸。镜头跟着挑夫穿过早市，越过石桥，沿王府中轴走到承运殿，最后停在东苑的水榭。
 
 <p align="center">
   <a href="docs/frames/market.webp"><img width="49%" src="docs/frames/market.webp" alt="早市，挑夫从柳树下走向石桥"></a>
@@ -14,7 +28,7 @@
   <br><sub>00:47　行过早市　　　／　　　02:49　榭上奉茶</sub>
 </p>
 
-## 人物如何走进画面
+## 01　人物与步态 · Characters
 
 <p align="center">
   <a href="docs/frames/portrait.webp"><img width="49%" src="docs/frames/portrait.webp" alt="梨摊主的白模、彩模、素描和全息转身"></a>
@@ -28,7 +42,7 @@
 
 [早期试镜](docs/试镜说明.txt) · [全息渲染](src/overture_mesh.cpp) · [角色绑定](src/independent_bind.py) · [步态调整](src/cast6_stride.py)
 
-## 从柱网到檐下
+## 02　梁枋与瓦作 · Architecture
 
 <p align="center">
   <a href="docs/frames/assembly.webp"><img width="49%" src="docs/frames/assembly.webp" alt="承运殿从构件装配到雨中全景"></a>
@@ -40,7 +54,7 @@
 
 [木构生成](src/joinery.cpp) · [滴水瓦几何](src/perf_rooftile.cpp) · [材质风化](src/patina.py)
 
-## 雨落在河上，也落在池里
+## 03　河流与园池 · Water
 
 ![东苑回池，鸭群从荷叶间游过，倒影被水波打散](docs/frames/water.webp)
 
@@ -48,11 +62,7 @@
 
 [河流速度场](src/throughflow.cpp) · [池面尾波](src/pond_wake.py) · [岸边垂柳](src/willow.cpp)
 
----
-
-### 影片档案
-
-**1920 × 1080　·　24 fps　·　03:00**
+## 04　影片档案 · Film Notes
 
 前 30 秒是制作快闪，配乐《起势》。随后 150 秒由 [30 个镜头](docs/shots.md)组成，配乐《重阙》，全片无解说。
 
