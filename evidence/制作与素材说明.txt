@@ -1,0 +1,130 @@
+﻿锦城雨歇 · 明代成都蜀王府
+00:00—00:30  制作快闪　｜　00:30—03:00  正片
+
+本机开源 TripoSR 单图试模与 Blender 五版试走。定稿使用 Tripo Studio 付费生成的六个独立原型，重新绑定和编排行走。全息与素描是根据梨摊主 H3.5 原始模型在本地计算的展示效果。01 至 03 为本机工程截图，04 至 12 为本版影片截帧。另附 Tripo 白模、彩模和六人原始预览。
+
+本版配乐《起势》《重阙》为项目编写，采用 Versilian Studios Chamber Orchestra 2 Community Edition 录音采样（CC0） https://github.com/sgossner/VSCO-2-CE 。
+步态参考数据　C. Fukuchi, R. Fukuchi and M. Duarte, WBDS 31C + 31S, https://doi.org/10.6084/m9.figshare.5722711.v6 ，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 。根据角色身高、步长、路面和布鞋轮廓重算骨盆与落脚曲线。
+以下为前期项目的历史素材说明，版本与片长以本次交付为准。
+锦城雨歇　·　明代成都蜀王府
+复原说明与素材致谢
+
+一　影片中的成都
+
+时间设在约公元 1600 年，明万历年间，初秋。镜头从城南街市过金水河，沿府门和中轴进入承运殿，再转入书房和东部水苑，最后回望成都。雨从密到疏，清晨的天气是为影片设计的。
+
+宫墙、南北中轴、入口桥群、门殿先后和东部水苑参考了文献与考古资料。金水河的主流与桥墩背水面采用不同流速。内苑池面以雨圈、风、水鸟与游鱼引起的局部波纹为主。流速和气象来自场景模拟。
+
+上部建筑的详细做法、釉色和纹样，街巷店铺的逐户位置，人物衣貌、动作、器用和书画陈设，均含艺术推演。书房里的杜诗和书名用于交代阅读情境。画面不能用作精确测绘图、蜀藩藏书目录或同时代实录。
+
+二　历史资料
+
+《四川总志》卷二·藩封
+https://www.shidianguji.com/book/NA04561/chapter/1mgqvb6qcge9i
+
+《明史》卷六十八·舆服四·亲王府制
+https://zh.wikisource.org/zh-hans/明史/卷68
+
+陈世松《明代蜀藩宗室考》
+https://www.xhuqk.com/xhdxxbzskb/cn/article/pdf/preview/10.19642/j.issn.1672-8505.2011.02.003.pdf#page=4
+
+四川大学历史文化学院《历史考古青年沙龙（成都）第五期纪要（下）》
+https://historytourism.scu.edu.cn/info/1035/3065.htm
+
+唐瑜、易立《如何通过数字化阐释与展示 让考古遗址更易于公众理解？》
+https://www.chinaclzl.com/jtzx_1/494.html
+
+四川省地方志工作办公室《地下“蜀王府”——明蜀王陵》
+https://www.thepaper.cn/newsDetail_forward_10833730
+
+三　行走动作数据与人物
+
+Claudiane Fukuchi、Reginaldo Fukuchi、Marcos Duarte
+A public data set of overground and treadmill walking kinematics and kinetics of healthy individuals
+https://doi.org/10.6084/m9.figshare.5722711.v6
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+使用 WBDS 31、36 号参与者的地面慢行与常速步行片段。提取并对齐承重、骨盆起伏和转动的相位，再按角色身高、步距、负载、路面与足底支撑约束调整。手势、道具交互、视线与群体走位另行制作。并非全身动捕。数据作者未对本片作任何背书。
+
+The overground walking data were processed, phase-aligned and adapted to animated characters. No endorsement is implied.
+
+动作参考文献
+https://doi.org/10.1371/journal.pone.0010047
+https://doi.org/10.1016/j.cub.2018.03.008
+
+人物头部和手部采用 MPFB / MakeHuman 的 CC0 基础网格与形变数据，并在角色上调整骨相、姿势和表情。
+
+四　书画、字形和材质
+
+克利夫兰艺术博物馆开放馆藏。下列画作均为 CC0，影片按构图裁切、装裱及调整色调，用于时代陈设。
+
+陸治　Daoist Retreat in Mountain and Stream (Landscape after Ni Zan [1301–1374])　1567
+https://clevelandart.org/art/1962.43
+
+謝時臣　Clouds and Waves at the Wu Gorge　c. 1547–67
+https://clevelandart.org/art/1968.213
+
+謝時臣　Returning to the Village in a Rainstorm　1530
+https://clevelandart.org/art/1975.94
+
+杜甫《堂成》《江村》《客至》《南鄰》用于书册。街市题字部分使用 Ma Shan Zheng（The Ma Shan Zheng Project Authors，SIL Open Font License 1.1）。书册字形经排版后转为模型，成片不附字体文件。
+https://github.com/googlefonts/mashanzheng
+
+部分木石、植被、食物和天空素材取自 Poly Haven 资产库。
+https://polyhaven.com/license
+
+五　声音
+
+全片无解说，按镜头距离混合雨声、水流、街市人声、脚步与器物声。以下为声音工程登记的 Freesound 原始素材，均标为 CC0，另含自行合成的雷声、落滴等拟音。声场是为场景重建的。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+kyles　forest boreal rain light hit plants softly1.flac
+https://freesound.org/people/kyles/sounds/637564/
+
+jmbphilmes　Freesound - Rain light 2 (rural) by jmbphilmes
+https://freesound.org/people/jmbphilmes/sounds/200273/
+
+leonelmail　Soft Rain Interior Perspective
+https://freesound.org/people/leonelmail/sounds/429081/
+
+felix.blume　Rain in forest, light rain with cricket, bird sometimes and cicada, insect in Amazon rainforest
+https://freesound.org/people/felix.blume/sounds/673290/
+
+nickydunne　Wind in trees.WAV
+https://freesound.org/people/nickydunne/sounds/463551/
+
+kyles　Freesound - rain light on ground and leaves closeup not so amazing.flac by kyles
+https://freesound.org/people/kyles/sounds/451151/
+
+Colonnades　Freesound - Light Rain on Umbrella Canvas by Colonnades
+https://freesound.org/people/Colonnades/sounds/760054/
+
+ceich93　Water_Lapping_River.wav
+https://freesound.org/people/ceich93/sounds/318064/
+
+felix.blume　Freesound - Rain in a village, light rain with wind on foliage, distant village sounds, slight voices, bird by felix.blume
+https://freesound.org/people/felix.blume/sounds/673956/
+
+craigsmith　R29-36-Chinese Voices Mongol Market.wav
+https://freesound.org/people/craigsmith/sounds/479579/
+
+kyles　footsteps shoes walk hard floor stone patio nice.flac
+https://freesound.org/people/kyles/sounds/637555/
+
+cybergrrl　boots on wet path.wav
+https://freesound.org/people/cybergrrl/sounds/334519/
+
+khenshom　Foley - Cotton clothes rustling - Fabric movement sound.wav
+https://freesound.org/people/khenshom/sounds/481075/
+
+TheHiraHira　Tea cup set down 2.mp3
+https://freesound.org/people/TheHiraHira/sounds/460241/
+
+六　制作与交互
+
+正片由 Blender / Cycles 渲染，结合 C++ 生成的构件、流场与调色处理。水面反光借鉴 cpp-3d-styles 第 581 例关于偏振与观察方向的原理。
+https://github.com/petergpt/cpp-3d-styles
+
+附带的“檐前滴水”离线模型采用 Three.js 展示，与成片共用十二种瓦面几何数据。实时光照和电影光照有差异。Three.js 的 MIT 许可随查看器内嵌。
+https://threejs.org/

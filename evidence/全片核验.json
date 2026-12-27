@@ -1,0 +1,282 @@
+{
+  "sha256": "2915422da4d9882d11f9f6049ae734387780359c734fe0a167f1b6e3bf825c30",
+  "streams": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "150.000000",
+        "nb_frames": "3600"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "150.000000",
+        "nb_frames": "7033"
+      }
+    ],
+    "format": {
+      "duration": "150.000000",
+      "size": "576290138"
+    }
+  },
+  "unique_sources": 3600,
+  "audio_dbfs": [
+    -24.56,
+    -24.51
+  ],
+  "contacts": 2448,
+  "exceptions": [],
+  "shots": [
+    {
+      "shot": 1,
+      "name": "城南连市",
+      "tc": "00:00:00",
+      "frames": 132,
+      "source": "本机六代",
+      "distinct": 132
+    },
+    {
+      "shot": 2,
+      "name": "临水木铺",
+      "tc": "00:05:12",
+      "frames": 132,
+      "source": "本机六代",
+      "distinct": 132
+    },
+    {
+      "shot": 3,
+      "name": "檐下晨炊",
+      "tc": "00:11:00",
+      "frames": 96,
+      "source": "云端六代",
+      "distinct": 96
+    },
+    {
+      "shot": 4,
+      "name": "行过早市",
+      "tc": "00:15:00",
+      "frames": 132,
+      "source": "本机六代",
+      "distinct": 132
+    },
+    {
+      "shot": 5,
+      "name": "雨中问价",
+      "tc": "00:20:12",
+      "frames": 96,
+      "source": "本机六代",
+      "distinct": 96
+    },
+    {
+      "shot": 6,
+      "name": "沿街陶肆",
+      "tc": "00:24:12",
+      "frames": 96,
+      "source": "本机六代",
+      "distinct": 96
+    },
+    {
+      "shot": 7,
+      "name": "从城南望府",
+      "tc": "00:28:12",
+      "frames": 108,
+      "source": "原片无损帧",
+      "distinct": 108
+    },
+    {
+      "shot": 8,
+      "name": "御河转折",
+      "tc": "00:33:00",
+      "frames": 144,
+      "source": "原片无损帧",
+      "distinct": 144
+    },
+    {
+      "shot": 9,
+      "name": "石表与狮",
+      "tc": "00:39:00",
+      "frames": 120,
+      "source": "本机六代",
+      "distinct": 120
+    },
+    {
+      "shot": 10,
+      "name": "金水三桥",
+      "tc": "00:44:00",
+      "frames": 120,
+      "source": "原片无损帧",
+      "distinct": 120
+    },
+    {
+      "shot": 11,
+      "name": "侧桥行旅",
+      "tc": "00:49:00",
+      "frames": 120,
+      "source": "本机六代",
+      "distinct": 120
+    },
+    {
+      "shot": 12,
+      "name": "仰看棂星门",
+      "tc": "00:54:00",
+      "frames": 120,
+      "source": "原片无损帧",
+      "distinct": 120
+    },
+    {
+      "shot": 13,
+      "name": "端礼门下",
+      "tc": "00:59:00",
+      "frames": 120,
+      "source": "原片无损帧",
+      "distinct": 120
+    },
+    {
+      "shot": 14,
+      "name": "过承运门",
+      "tc": "01:04:00",
+      "frames": 144,
+      "source": "原片无损帧",
+      "distinct": 144
+    },
+    {
+      "shot": 15,
+      "name": "西庑扫花",
+      "tc": "01:10:00",
+      "frames": 120,
+      "source": "本机六代",
+      "distinct": 120
+    },
+    {
+      "shot": 16,
+      "name": "承运殿",
+      "tc": "01:15:00",
+      "frames": 144,
+      "source": "原片无损帧",
+      "distinct": 144
+    },
+    {
+      "shot": 17,
+      "name": "廊前候见",
+      "tc": "01:21:00",
+      "frames": 96,
+      "source": "本机六代",
+      "distinct": 96
+    },
+    {
+      "shot": 18,
+      "name": "雨落檐前",
+      "tc": "01:25:00",
+      "frames": 96,
+      "source": "原片无损帧",
+      "distinct": 96
+    },
+    {
+      "shot": 19,
+      "name": "梁枋与格扇",
+      "tc": "01:29:00",
+      "frames": 120,
+      "source": "原片无损帧",
+      "distinct": 120
+    },
+    {
+      "shot": 20,
+      "name": "殿内浮香",
+      "tc": "01:34:00",
+      "frames": 72,
+      "source": "本机六代",
+      "distinct": 72
+    },
+    {
+      "shot": 21,
+      "name": "悬轴山水",
+      "tc": "01:37:00",
+      "frames": 96,
+      "source": "原片无损帧",
+      "distinct": 96
+    },
+    {
+      "shot": 22,
+      "name": "宝座屏风",
+      "tc": "01:41:00",
+      "frames": 120,
+      "source": "原片无损帧",
+      "distinct": 120
+    },
+    {
+      "shot": 23,
+      "name": "展卷",
+      "tc": "01:46:00",
+      "frames": 72,
+      "source": "原片无损帧",
+      "distinct": 72
+    },
+    {
+      "shot": 24,
+      "name": "书房清供",
+      "tc": "01:49:00",
+      "frames": 144,
+      "source": "本机六代",
+      "distinct": 144
+    },
+    {
+      "shot": 25,
+      "name": "重殿与后寝",
+      "tc": "01:55:00",
+      "frames": 144,
+      "source": "原片无损帧",
+      "distinct": 144
+    },
+    {
+      "shot": 26,
+      "name": "东府台榭",
+      "tc": "02:01:00",
+      "frames": 144,
+      "source": "原片无损帧",
+      "distinct": 144
+    },
+    {
+      "shot": 27,
+      "name": "回池芙蓉",
+      "tc": "02:07:00",
+      "frames": 120,
+      "source": "原片无损帧",
+      "distinct": 120
+    },
+    {
+      "shot": 28,
+      "name": "行过石桥",
+      "tc": "02:12:00",
+      "frames": 120,
+      "source": "本机六代",
+      "distinct": 120
+    },
+    {
+      "shot": 29,
+      "name": "榭上奉茶",
+      "tc": "02:17:00",
+      "frames": 120,
+      "source": "本机六代",
+      "distinct": 120
+    },
+    {
+      "shot": 30,
+      "name": "一城烟树",
+      "tc": "02:22:00",
+      "frames": 192,
+      "source": "原片无损帧",
+      "distinct": 192
+    }
+  ]
+}

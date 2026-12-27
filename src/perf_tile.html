@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>檐前滴水　|　锦城雨歇 · 明代成都蜀王府</title>
+<style>
+*{box-sizing:border-box}
+:root{--linen:#ebdfc6;--ink:#cbbfa8;--gold:#dcc391;--sub:#a6afa7;--faint:rgba(207,206,176,.25);--tea:#b95233;--serif:'Noto Serif SC','Songti SC','STSong','SimSun',serif;--sans:'Microsoft YaHei','PingFang SC',sans-serif}
+html,body{height:100%;margin:0;overscroll-behavior:none}
+body{background:radial-gradient(ellipse at 68% 32%,#405147 0,#24362f 31%,#182522 58%,#0d1919 100%);color:var(--linen);font:15px var(--sans);letter-spacing:.08em;overflow:hidden}
+body:after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.115;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0H170V170H0z'/%3E%3C/svg%3E")}
+button,input{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:none;cursor:pointer;touch-action:manipulation;transition:background .22s,color .22s,border-color .22s}
+button:hover{color:#fff4d7;border-color:#ecd0a7}
+button:focus-visible,input:focus-visible,#study:focus-visible{outline:2px solid #e6ba7e;outline-offset:3px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header,footer{position:absolute;left:5vw;right:5vw;display:flex;align-items:center;justify-content:space-between}
+header{height:11vh;top:0;gap:14px;border-bottom:1px solid var(--faint)}
+.brand{display:flex;align-items:center;gap:17px;font:18px var(--serif);letter-spacing:.22em}
+.seal{font:19px/21px KaiTi,STKaiti,var(--serif);display:flex;align-items:center;justify-content:center;height:39px;width:39px;letter-spacing:0;border:1px solid #dd9878;outline:2px solid #af4a35;background:#a94531;color:#f5dcba}
+.small{color:var(--sub);font:12px var(--sans);letter-spacing:.18em}
+.headText{display:flex;flex-direction:column;gap:4px}
+#return{display:flex;align-items:center;gap:9px;color:var(--gold);font:14px var(--sans);padding:10px 0 10px 15px}
+.key{color:var(--gold);font:14px var(--serif);letter-spacing:.28em;display:flex;align-items:center;gap:15px}
+.key:before{content:'';display:inline-block;width:28px;height:1px;background:var(--gold);opacity:.73}
+article{position:absolute;left:6.5vw;top:49%;transform:translateY(-50%);width:29vw;max-width:510px;z-index:2;pointer-events:none}
+h1{font:clamp(43px,min(5.4vw,9.7vh),95px) var(--serif);font-weight:500;letter-spacing:.1em;margin:2.4vh 0 2.7vh;line-height:1.25;color:#faecd3}
+p{font-size:clamp(14px,1.08vw,19px);font-family:var(--serif);line-height:2.05;max-width:22em;text-wrap:pretty;margin:0;color:#d4d3bf}
+fieldset{pointer-events:all;border:none;margin:5.6vh 0 0;padding:0;min-width:0;display:flex;align-items:center;gap:11px}
+legend{font-size:12px;letter-spacing:.22em;margin-bottom:14px;color:var(--sub)}
+.chip{display:flex;gap:8px;align-items:center;justify-content:center;font-size:14px;min-height:44px;padding:10px 16px;border:1px solid var(--faint);border-radius:3px;color:#c2cbbc}
+.chip:before{content:'';width:13px;height:13px;border:1px solid #ffffff50;background:linear-gradient(143deg,#d59a68,#703924);border-radius:50%}
+.chip:nth-of-type(2):before{background:linear-gradient(143deg,#88a48b,#2c5948)}
+.chip:nth-of-type(3):before{background:radial-gradient(ellipse at 34% 26%,#fbffeb 0%,#90bead 16%,#377162 44%,#254335 84%)}
+.chip[aria-pressed=true]{color:#fff1d2;border-color:var(--gold);background:#d6b77d1c}
+.light{margin-top:3vh;display:flex;gap:16px;align-items:center;color:#e5c892;font-size:13px;pointer-events:all}
+.light label{flex-shrink:0;color:var(--ink);font:15px var(--serif);letter-spacing:.15em}
+input[type=range]{appearance:none;height:32px;background:transparent;display:block;width:min(17vw,310px);position:relative;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,#938975,#d4ba91,#657268)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border:3px solid #e5c892;border-radius:50%;background:#29312c;margin-top:-6px}
+#viewer{position:absolute;right:3.8vw;left:35vw;top:11.2vh;bottom:15.5vh;display:flex;align-items:center;justify-content:center}
+#stage{width:100%;height:100%;display:block;position:relative}
+#study{position:absolute;inset:0;cursor:grab;touch-action:none;width:100%;height:100%;filter:drop-shadow(3.2vw 4.5vh 3.5vh #0006)}
+#study:active{cursor:grabbing}
+.hint{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.15em;color:#b1bbaf;white-space:nowrap;pointer-events:none}
+.hint svg{vertical-align:middle;margin-right:8px}
+#status{position:absolute;top:50%;left:10%;width:80%;text-align:center;line-height:1.8}
+#status[hidden]{display:none}
+footer{bottom:0;height:10.1vh;border-top:1px solid var(--faint);gap:8px}
+.credits{color:var(--sub);line-height:1.7;letter-spacing:.12em;font-size:12px}
+#dial{display:flex;align-items:center;gap:11px}
+#dial small{font-size:12px;color:var(--ink);padding-right:9px;white-space:nowrap}
+#dial button{display:grid;place-items:center;width:39px;height:39px;border:1px solid var(--faint);border-radius:50%}
+#dial button:hover{border-color:var(--gold)}
+output{font:16px Georgia,serif;text-align:center;white-space:nowrap;letter-spacing:.11em}
+output span{font-size:13px;color:var(--sub)}
+#caption{display:block;color:#ede0c5}
+@media(min-width:821px) and (max-width:1080px){article{width:33vw;left:5vw}.chip{padding:9px 10px}p{font-size:14px}fieldset{gap:7px}.credits{font-size:11px}}
+@media(max-height:600px) and (min-aspect-ratio:11/10){header{height:14vh}.brand{font-size:16px}.seal{width:29px;height:29px}.small{font-size:11px}article{width:34vw;left:4.7vw}.key{font-size:11px}h1{font-size:5.1vw;margin:1vh 0}article p{font-size:12px;line-height:1.6}legend{display:none}fieldset{gap:7px;margin-top:3vh}.chip{font-size:11px;padding:7px 8px;min-height:29px;gap:3px}.chip:before{width:10px;height:10px}.light{margin-top:1vh}footer{height:13vh}.credits{font-size:10px}.hint{font-size:10px}#dial button{height:32px;width:32px}#viewer{top:14vh;bottom:21vh;left:38vw}#caption{display:none}}
+@media(max-aspect-ratio:11/10){
+body{overflow-y:auto;min-height:710px;position:relative;background:radial-gradient(ellipse at 55% 41%,#3b5146 0%,#1d302d 51%,#0f1c1c 100%)}
+header{height:8.5%;gap:8px}.brand{font-size:15px;gap:12px}.seal{width:31px;height:31px;font-size:17px}.small{font-size:10px}
+#return{font-size:12px;gap:6px}
+#viewer{left:1vw;right:1vw;top:9%;bottom:46%}
+.hint{font-size:11px;letter-spacing:.09em}
+article{top:59%;width:89vw;left:5.5vw;transform:none;max-width:none;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}
+h1{order:-1;font-size:clamp(26px,4.7vh,54px);margin:0 0 1.1vh}
+.key{font-size:clamp(12px,1.8vh,19px);gap:10px;letter-spacing:.17em}
+.key:before{width:5vw}
+p{min-width:100%;font-size:clamp(13px,1.88vh,19px);line-height:1.72}
+fieldset{margin-top:2.05vh;width:100%;gap:7px}
+legend{display:none}
+.chip{min-height:36px;font-size:13px;padding:10px 12px;flex:1}
+.light{width:100%;margin-top:1vh}
+input[type=range]{flex-grow:1}.light label{font-size:13px}
+footer{height:10%;gap:6px}.credits{font-size:10px;max-width:50%;letter-spacing:.02em}#dial{gap:6px}#dial small{display:none}
+#dial button{width:34px;height:34px}
+}
+</style></head>
+<body>
+<header>
+<div class="brand"><div class="seal">蜀</div><div class="headText">锦城雨歇<span class="small">明代成都蜀王府　·　营造细部</span></div></div>
+<button id="return"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 1.4 6"/></svg>复位</button>
+</header>
+<main>
+<article>
+<div class="key">莲瓣纹绿釉瓦</div><h1>檐前滴水</h1>
+<p>雨水顺着瓦沟流到檐口，沿尖端滴落。把光移到侧面，能看清莲瓣的起伏，也能看见边缘露出的陶胎。</p>
+<fieldset id="finish"><legend>表面</legend><button class="chip" aria-pressed="false">素胎</button><button class="chip" aria-pressed="false">施釉</button><button class="chip" aria-pressed="true">雨后</button></fieldset>
+<div class="light"><label for="sun">光向</label><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M2 12h2m4.5-6L6 3.7M20 12h2m-10 8v2M12 2v2m4 2 2-2M6 17l-2 2m13-2 2 2"/></svg><input id="sun" type="range" min="-112" max="112" value="-53" step="1" aria-label="左右移动入射光"></div>
+</article>
+<section id="viewer" aria-label="拖动或按方向键翻转瓦片，滚轮或双指缩放">
+<div id="stage"><canvas id="study" tabindex="0" aria-label="绿釉滴水瓦三维模型"></canvas><div id="status">正在装入瓦件…</div></div>
+<div class="hint"><svg viewBox="0 0 24 24"><path d="M9 10 5 6l4-4M5 6h9a7 7 0 0 1 6 7m-5 1 4 4-4 4m4-4h-9a7 7 0 0 1-6-7"/></svg>拖动翻转　·　滚轮或双指缩放</div>
+</section>
+</main>
+<footer><div class="credits"><span id="caption">正片 01′25″　雨落檐前</span>取自影片三维模型，纹样与磨损为复原推演</div>
+<div id="dial"><small>同模异烧</small>
+<button id="prev" aria-label="上一件"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+<output aria-live="polite"><b id="idx">01</b><span> / 12</span></output>
+<button id="next" aria-label="下一件"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+</div></footer>
+<script id="data" type="application/octet-stream">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

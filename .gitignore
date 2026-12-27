@@ -1,0 +1,13 @@
+**/__pycache__/
+*.pyc
+*.blend*
+*.glb
+*.mp4
+*.wav
+*.png
+*.jpg
+*.dll
+*.exe
+.env*
+*.toml
+*.log

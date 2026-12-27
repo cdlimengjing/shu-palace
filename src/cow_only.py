@@ -1,0 +1,5 @@
+run('herd_common')
+run('herd_head')
+run('hide_wrap')
+run('market_ox')
+cow=market_ox()

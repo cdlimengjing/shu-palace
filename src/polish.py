@@ -1,0 +1,5 @@
+run('understory')
+run('approach')
+run('commons')
+run('joinery')
+if (root/'src/wear.py').exists():run('wear')

@@ -1,0 +1,71 @@
+{
+  "锦城雨歇·明代成都蜀王府·制作快闪与正片·1080P.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "180.000000",
+        "nb_frames": "4320"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "180.000000",
+        "nb_frames": "8439"
+      }
+    ],
+    "format": {
+      "duration": "180.000000",
+      "size": "642769802"
+    },
+    "sha256": "a9e8cea70d6016d0eab9e689ab8e0145b84ddd868ca26ed7cde9bf99b05acc02",
+    "peak_dbfs": -2.68,
+    "quietest_second_dbfs": -47.81
+  },
+  "锦城雨歇·人物与建模快闪·30秒.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "color_space": "bt709",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "30.000000",
+        "nb_frames": "720"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "30.000000",
+        "nb_frames": "1408"
+      }
+    ],
+    "format": {
+      "duration": "30.000000",
+      "size": "65910096"
+    },
+    "sha256": "1f8873f00ac6b2ba1f88a9e107203f425688238248141abda335ce8e44ab9611",
+    "peak_dbfs": -2.68,
+    "quietest_second_dbfs": -39.75
+  },
+  "逐帧对比": {
+    "与30秒快闪一致": 720,
+    "与六代正片一致": 3600,
+    "接片秒数": 30
+  }
+}

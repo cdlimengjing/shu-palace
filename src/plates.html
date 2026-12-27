@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>锦城雨歇 · 三十镜原片</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{--ink:#efe9dc;--sage:#a2af9f;--ochre:#e6c181;margin:0;min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto minmax(260px,1fr) auto;background:#121915;color:var(--ink);font:14px/1.5 "Microsoft YaHei UI",sans-serif}header,nav,section,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:14px 3vw}header{border-bottom:1px solid #424f41}h1{font:25px "STSong","SimSun",serif;letter-spacing:.19em;margin:0 10px 0 0}#stamp,output{font:17px Consolas,monospace;color:var(--ochre);white-space:nowrap}button,a,select{font:inherit;color:inherit;background:#1d2922;border:1px solid #475349;border-radius:5px;cursor:pointer;text-decoration:none;padding:7px 13px}button:focus-visible,a:focus-visible,select:focus-visible,button:hover,a:hover,select:hover{border-color:var(--ochre)}button:disabled{opacity:.36;cursor:default}button[aria-pressed=true]{background:var(--ochre);color:#121915}a#original,header nav{margin-left:auto}main{display:grid;place-items:center;overflow:auto;background:#090d0b;min-height:0;min-width:0;height:calc(100dvh - 209px)}figure{margin:0;min-width:0;line-height:0;position:relative;cursor:zoom-in}img{max-width:100%;max-height:calc(100dvh - 209px);object-fit:contain}main.wide{display:block}main.wide figure{width:max-content;cursor:zoom-out}main.wide img{max-width:none;max-height:none}#source{display:none;position:absolute;inset:0;width:100%;height:100%;clip-path:inset(0 50% 0 0)}#line{position:absolute;inset:0 auto 0 50%;width:2px;background:#f3d293;pointer-events:none}#line:before,#line:after{position:absolute;content:"早版";left:-55px;top:18px;background:#131b15d9;color:#f6ebdb;padding:5px 9px;line-height:1.5;border-radius:4px;white-space:nowrap}#line:after{content:"入剪";left:11px}section{width:100%;gap:10px}input{min-width:70px;accent-color:var(--ochre);cursor:pointer;flex:1}footer{padding-top:11px;border-top:1px solid #434c42}small{color:var(--sage)}#note{margin-right:auto;color:var(--sage)}#err{color:#efb79a}#split{flex:.28}#index{min-width:108px;text-align:center}select{max-width:92vw}*[hidden]{display:none!important}
+@media(max-width:780px){header,footer{gap:8px;padding:9px 12px}header h1{font-size:20px}header nav{margin:0}main{height:52dvh}img{max-height:52dvh}footer small{font-size:11px}button,select,a{padding:6px 9px;font-size:13px}#index{font-size:13px;min-width:70px}#stamp{font-size:15px}#split{flex:1 0 65%}}
+</style></head><body>
+<header><h1>锦城雨歇</h1><select id="folders" aria-label="按剪辑顺序选择镜头"></select><span id="stamp"></span><nav><a href="蜀王府·空间导览.html">空间导览</a><a id="film" target="_blank" rel="noopener">从本帧看片 ↗</a></nav></header>
+<main id="stage"><figure id="frame"><img id="still" alt="入剪的渲染原片"><img id="source" alt="同一时码的上一版画面"><span hidden id="line"></span></figure><span id="err" role="alert" hidden></span></main>
+<footer><section><button id="prev" title="左方向键">上一帧</button><input id="scrub" type="range" min="1" max="3600" aria-label="影片帧号" value="1"><output id="index" for="scrub"></output><button id="next" title="右方向键">下一帧</button><button id="fit" aria-pressed="false">原大</button></section>
+<section><span id="note" aria-live="polite"></span><button hidden id="compare" aria-pressed="false">早版对照</button><input type="range" min="1" max="99" value="50" id="split" hidden aria-label="拖动早版和入剪画面分界线"><a target="_blank" rel="noopener" id="original">打开原片 ↗</a></section>
+<small>画面为调色前的实渲原片。用左右键翻帧，按 F 全屏。重拍镜头可拖动分界线比较相同时码的两版构图。</small></footer>
+<script>
+// START CUT
+// END CUT
+const $=x=>document.getElementById(x)
+const p=n=>String(n).padStart(2,'0')
+const tc=f=>[Math.floor(f/1440),Math.floor(f/24)%60,f%24].map(p).join(':')
+let now=1,tag=0,compare=false,want=false,draw=0
+for(const s of cut)$('folders').add(new Option(p(s.sequence)+'   '+s.timecode.slice(0,5)+'   '+s.label,s.start))
+function wipe(){
+ const x=$('split').value
+ $('source').style.clipPath='inset(0 '+(100-x)+'% 0 0)'
+ $('line').style.left=x+'%'
+}
+function compareMode(on){
+ compare=!!on
+ $('split').hidden=!compare
+ $('line').hidden=!compare
+ $('compare').setAttribute('aria-pressed',String(compare))
+ $('source').style.display=compare?'block':'none'
+ if(compare)wipe()
+}
+async function load(src){
+ const im=new Image();im.src=src
+ await im.decode()
+ if(im.naturalWidth*9!==im.naturalHeight*16)throw new Error(src)
+ return im
+}
+async function go(value){
+ const t=++tag
+ now=Math.max(1,Math.min(3600,Number(value)|0))
+ const s=cut.find(v=>v.end>=now)
+ const n=now-s.start+1
+ const path=(d,i)=>d+'/'+String(i).padStart(4,'0')+'.png'
+ const src=path(s.folder,n+s.offset)
+ $('folders').value=s.start;$('scrub').value=now
+ $('index').textContent=now+' / 3600'
+ $('stamp').textContent=tc(now-1)
+ $('prev').disabled=now===1;$('next').disabled=now===3600
+ $('compare').hidden=!s.previous
+ $('film').href='锦城雨歇.mp4#t='+((now-1)/24).toFixed(5)
+ $('original').href=src
+ $('err').hidden=true
+ $('note').textContent='正在读取原片…'
+ if(!s.previous)want=false
+ compareMode(false)
+ try{
+  const im=await load(src);if(t!==tag)return
+  $('still').src=src;$('frame').hidden=false
+  $('note').textContent=s.category+'　'+im.naturalWidth+' × '+im.naturalHeight+'　镜内 '+n+' / '+(s.end-s.start+1)
+  const param='#'+now
+  if(location.hash!==param)try{history.replaceState(null,'',param)}catch{}
+  if(want&&s.previous){
+   const orig=path(s.previous.folder,n+s.previous.offset)
+   try{await load(orig);if(t!==tag)return;$('source').src=orig;compareMode(true)}
+   catch{if(t!==tag)return;$('note').textContent='早版原片不可用，当前显示入剪版。'}
+  }
+ }catch{if(t!==tag)return;$('frame').hidden=true;$('err').hidden=false;$('err').textContent='无法打开 '+src;$('note').textContent='请检查同目录图序。'}
+}
+$('prev').onclick=()=>go(now-1);$('next').onclick=()=>go(now+1)
+$('scrub').oninput=e=>{cancelAnimationFrame(draw);draw=requestAnimationFrame(()=>go(e.target.value))}
+$('folders').onchange=e=>go(e.target.value)
+$('frame').onclick=$('fit').onclick=()=>$('fit').setAttribute('aria-pressed',String($('stage').classList.toggle('wide')))
+$('compare').onclick=()=>{want=!want;go(now)}
+$('split').oninput=wipe
+addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.target.id==='split')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(now+(e.key==='ArrowLeft'?-1:1))}
+ if(e.key.toLowerCase()==='f')document.fullscreenElement?document.exitFullscreen():document.body.requestFullscreen()
+})
+addEventListener('hashchange',()=>go(location.hash.slice(1)))
+go(location.hash.slice(1)||1)
+</script></body></html>

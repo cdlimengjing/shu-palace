@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>梨摊主人 · 明代成都蜀王府</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eeeadf;background:#191c1b;font:15px/1.6 "Microsoft YaHei",sans-serif}main{position:relative;display:grid;grid-template-columns:clamp(245px,23vw,358px) 1fr;height:100dvh;min-height:510px}aside{background:#1b201e;padding:clamp(18px,3vw,54px);display:flex;flex-direction:column;justify-content:center;gap:19px;border-right:1px solid #ffffff0f}section{display:flex;flex-direction:column;min-width:0;background:radial-gradient(ellipse at 51% 42%,#464d47,#262d2a 64%,#1d2221);position:relative}
+h1{font:500 clamp(31px,3vw,54px)/1.2 STSong,SimSun,serif;letter-spacing:.08em;margin:8px 0 0}small,.tag{font:12px/1.65 "Microsoft YaHei",sans-serif;letter-spacing:.13em;color:#d4ab78}p{color:#bec6bf;margin:0;font-size:13px;line-height:1.9}button{background:#ffffff05;color:#d5d9d4;cursor:pointer;border:1px solid #ffffff24;font:inherit;padding:9px 16px;border-radius:4px}button:hover{background:#ffffff15}button.on{color:#202722;background:#e6c599;border-color:#e6c599}button:disabled{opacity:.42;cursor:default}#modes{display:grid;gap:6px}#modes button{text-align:left;display:flex;align-items:center;gap:14px}i{font:12px Georgia;opacity:.76}#space{flex:1;position:relative;min-height:0}canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}canvas:active{cursor:grabbing}nav,footer{display:flex;align-items:center;gap:8px;padding:18px 26px}nav{justify-content:space-between}nav button,footer button{padding:7px 13px;font-size:13px}#time{width:100%;min-width:40px;accent-color:#e2bf8d;cursor:pointer}output{font:14px Consolas,monospace;white-space:nowrap}footer{background:#171d1ca6}#tip{position:absolute;bottom:2%;left:0;right:0;text-align:center;pointer-events:none;color:#ccd4cbc9;font-size:12px;letter-spacing:.1em}#label{font-size:13px;color:#ded9cc}#marks{display:grid;grid-template-columns:1fr 1fr;gap:8px}#marks button{padding:6px 12px;font-size:13px}hr{width:100%;border:0;border-top:1px solid #ffffff20;margin:2px 0}#error{position:absolute;left:8%;top:40%;z-index:2;max-width:84%}
+@media(max-width:760px){main{grid-template-columns:1fr;grid-template-rows:auto 1fr;min-height:560px}aside{padding:13px 15px;gap:10px}h1{font-size:25px}#modes{display:flex;gap:6px}#modes button{padding:6px 10px;justify-content:center;flex:1;font-size:13px}i,aside p,hr,#marks,.tag{display:none}nav,footer{padding:10px 12px;gap:5px}nav button,footer button{padding:6px 9px}#label{font-size:11px}output{font-size:11px}}
+@media(max-height:650px) and (min-width:761px){aside{gap:9px;padding:14px 22px}#marks button{padding:3px 8px}aside p{line-height:1.55}}#aTag,#bTag{position:absolute;z-index:3;top:3%;background:#151b19cd;border:1px solid #ffffff26;border-radius:4px;padding:4px 14px;letter-spacing:.11em;pointer-events:none;color:#f3dfbf}
+#aTag{left:4%}#bTag{right:4%}#divider{position:absolute;top:1%;bottom:6%;left:50%;border-left:1px solid #eee4cc30;z-index:1;pointer-events:none}
+#portraits{position:absolute;inset:0;display:none;place-items:center;container-type:size;background:#1a1e1c;z-index:2}
+#portraits>div{height:min(100cqh,116.66cqw);aspect-ratio:6/7;position:relative;overflow:hidden}
+#portraits img,#clip,#wipe{position:absolute;inset:0;width:100%;height:100%;margin:0;pointer-events:none}
+#portraits #wipe{opacity:0;cursor:ew-resize;pointer-events:auto;touch-action:none}
+#clip{clip-path:inset(0 50% 0 0)}
+#bar{position:absolute;top:0;bottom:0;left:50%;width:1px;background:#ffe8b7}
+#bar:before{content:'‹　›';position:absolute;top:74%;transform:translateX(-50%);background:#fcdfae;color:#17221e;border-radius:50px;line-height:30px;padding:0 10px;white-space:nowrap;font-size:18px}
+#angles{display:none;justify-content:center;gap:8px;padding:14px 0}
+#angles button{font-size:13px;padding:7px 12px}
+#tip{z-index:2}#info{min-height:75px}
+@media(min-width:761px){aside{gap:clamp(7px,1.9vh,18px);overflow:auto}#modes button{padding:7px 13px}}
+@media(max-width:760px){#modes{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}#modes button{font-size:12px;padding:8px 0}#aTag,#bTag{font-size:12px}#tip{letter-spacing:0}#marks{display:none}}
+@media(max-height:670px) and (min-width:761px){aside>p:not(#info){display:none}aside{justify-content:flex-start}}
+</style>
+<main><aside><header><small>明代成都蜀王府　/　人物试镜 02</small><h1>梨摊主人</h1></header>
+<p>同一条南街，同一位卖梨人。两版动作同步播放，拖动可以从任意角度观察。</p>
+<div id="modes"><button class="on" id="pair"><i>01</i>步态对照</button><button id="face"><i>02</i>脸型对照</button><button id="walk"><i>03</i>新版全身</button><button id="bone"><i>04</i>骨架落脚</button></div>
+<hr><span class="tag">动作定位　/　24 帧每秒</span>
+<div id="marks"><button data-f="1">起步</button><button data-f="56">转身</button><button data-f="104">回看</button><button data-f="125">迎客</button></div>
+<p id="info"></p></aside>
+<section><nav><span id="label">正在读取本地模型</span><div><button id="path">轨迹</button> <button id="top">俯视</button> <button id="home">复位</button></div></nav>
+<div id="space"><div id="aTag">初版</div><div id="bTag">第二版</div><div id="divider"></div><div id="portraits"><div><img id="newface"><div id="clip"><img id="oldface"></div><div id="bar"></div><input id="wipe" aria-label="左右拖动比较脸型" type="range" min="0" max="100" step="0.1" value="50"></div></div><div id="error"></div><div id="tip">拖动旋转　·　滚轮缩放　·　右键平移</div></div>
+<div id="angles"><button data-angle="neutral">正面</button><button data-angle="quarter">斜侧</button><button data-angle="profile">侧面</button><button data-angle="greet">迎客</button></div><footer><button id="play" aria-label="播放或暂停">▶</button><button id="prev" aria-label="上一帧">‹</button><input id="time" type="range" min="1" max="144" value="56" aria-label="逐帧查看"><button id="next" aria-label="下一帧">›</button><output id="count">056 / 144</output><button id="speed">1×</button></footer></section></main>
+<script>window.onerror=(_,s,l,c,e)=>document.getElementById("error").textContent=String(e||_);const packet=PAYLOAD;</script><script>APP</script></html>
